@@ -1,6 +1,6 @@
 export interface Books {
     title: String,
-    aurther: String,
+    author: String,
     date: String,
     rates: String
 }
