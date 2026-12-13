@@ -8,8 +8,8 @@ import { BooksService } from '../books.service';
   styleUrls: ['./book-names.component.css']
 })
 export class BookNamesComponent implements OnInit{
-    books: any;
-    bookTableHeaders: any[] =["Title","Aurther","Date","Rating"];
+    books: Books[] = [];
+    bookTableHeaders: any[] =["Title","Author","Date","Rating"];
 
     getAllBooks(){
         this.bookService.getAllBooks().subscribe((data)=>{

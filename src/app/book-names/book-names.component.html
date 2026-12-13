@@ -12,7 +12,7 @@
             <tr *ngFor="let book of books">
                <td>{{book.title}}</td>
                <td>{{book.author}}</td>
-               <td>{{book.date}}</td>
+               <td>{{book.date | date}}</td>
                <td>{{book.rates}}</td>
             </tr>
          </tbody>

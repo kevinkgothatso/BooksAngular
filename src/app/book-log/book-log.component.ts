@@ -13,7 +13,7 @@ export class BookLogComponent {
 
   booksForm = new FormGroup({
     title: new FormControl(),
-    aurther: new FormControl(),
+    author: new FormControl(),
     date: new FormControl(),
     rates: new FormControl()
   });
@@ -23,7 +23,7 @@ export class BookLogComponent {
   postBookNames(){
    console.log(this.booksForm.value);
       this.bookService.postABoook(this.booksForm.value).subscribe((res)=>{
-            if(res.message = "success"){
+            if(res.message === "success"){
               this.router.navigate(['/home/book-names']);
             }
       });
